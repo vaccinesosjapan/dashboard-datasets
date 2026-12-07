@@ -3003,5 +3003,20 @@ settings: [
     source: {
       url: https://www.mhlw.go.jp/content/10900000/001775050.pdf,
     },
+  },
+  {
+    date: '2026/12/04',
+    file: '001776702.csv',
+    output: '001776702.json',
+    pages: '',
+    expected_count: {
+      certified: 0,
+      repudiation: 29
+    },
+    reason-type: 'TypeB',
+    script-version: v2,
+    source: {
+      url: https://www.mhlw.go.jp/content/10900000/001776702.pdf,
+    },
   }
 ]

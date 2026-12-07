@@ -1,12 +1,12 @@
 {
-  "date": "2026/11/30",
-  "total_entries": 15803,
+  "date": "2026/12/04",
+  "total_entries": 15813,
   "certified_count": 9519,
-  "denied_count": 5155,
+  "denied_count": 5184,
   "pending_count": 15,
-  "open_cases_count": 1114,
+  "open_cases_count": 1095,
   "certified_death_count": 1080,
-  "denied_death_count": 839,
+  "denied_death_count": 843,
   "certified_counts": [
     {
       "name": "medical_expenses",
@@ -28,7 +28,7 @@
   "denied_counts": [
     {
       "name": "medical_expenses",
-      "count": 3577
+      "count": 3598
     },
     {
       "name": "disability_pension_of_children",
@@ -36,11 +36,11 @@
     },
     {
       "name": "disability_pension",
-      "count": 714
+      "count": 718
     },
     {
       "name": "death",
-      "count": 839
+      "count": 843
     }
   ]
 }
