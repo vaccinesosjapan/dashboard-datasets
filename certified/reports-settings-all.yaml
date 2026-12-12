@@ -3018,5 +3018,20 @@ settings: [
     source: {
       url: https://www.mhlw.go.jp/content/10900000/001776702.pdf,
     },
+  },
+  {
+    date: '2026/12/10',
+    file: '001778989.csv',
+    output: '001778989.json',
+    pages: '',
+    expected_count: {
+      certified: 1,
+      repudiation: 32
+    },
+    reason-type: 'TypeB',
+    script-version: v2,
+    source: {
+      url: https://www.mhlw.go.jp/content/10900000/001778989.pdf,
+    },
   }
 ]
