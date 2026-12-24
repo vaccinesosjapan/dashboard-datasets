@@ -3033,5 +3033,35 @@ settings: [
     source: {
       url: https://www.mhlw.go.jp/content/10900000/001778989.pdf,
     },
+  },
+  {
+    date: '2026/12/22',
+    file: '001784621.csv',
+    output: '001784621.json',
+    pages: '',
+    expected_count: {
+      certified: 0,
+      repudiation: 9
+    },
+    reason-type: 'TypeB',
+    script-version: v2,
+    source: {
+      url: https://www.mhlw.go.jp/content/10900000/001784621.pdf,
+    },
+  },
+  {
+    date: '2026/12/22',
+    file: '001784621-2.csv',
+    output: '001784621-2.json',
+    pages: '',
+    expected_count: {
+      certified: 0,
+      repudiation: 6
+    },
+    reason-type: 'TypeB',
+    script-version: v3,
+    source: {
+      url: https://www.mhlw.go.jp/content/10900000/001784621.pdf,
+    },
   }
 ]
