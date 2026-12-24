@@ -19,18 +19,18 @@
 #
 settings: [
   {
-    date: '2026/12/10',
-    file: '001778989.csv',
-    output: '001778989.json',
+    date: '2026/12/22',
+    file: '001784621-2.csv',
+    output: '001784621-2.json',
     pages: '',
     expected_count: {
-      certified: 1,
-      repudiation: 32
+      certified: 0,
+      repudiation: 6
     },
     reason-type: 'TypeB',
-    script-version: v2,
+    script-version: v3,
     source: {
-      url: https://www.mhlw.go.jp/content/10900000/001778989.pdf,
+      url: https://www.mhlw.go.jp/content/10900000/001784621.pdf,
     },
   }
 ]
